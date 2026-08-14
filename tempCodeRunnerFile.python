@@ -1,0 +1,10 @@
+
+import matplotlib.pyplot as plt 
+import numpy as np 
+y = np.array([35,25,15,25])
+mylables = ["Apple","Banana","Cherry","Mango"]
+
+myexplode = [0.1,0,0,0]
+
+plt.pie(y,labels=mylables,explode=myexplode,shadow=True)
+plt.show()

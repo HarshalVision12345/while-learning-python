@@ -1,0 +1,11 @@
+country,age,salary,purchased
+france,34,75893,NO
+spain,43,57498,NO
+germany,52,46387,YES
+france,NaN,43879,YES
+spain,70,NaN,YES
+germany,79,78437,NO
+france,88,908390,NO
+spain,97,589044,YES
+germany,106,59393,YES
+spain,115,389832,NO

@@ -1,0 +1,51 @@
+import pandas as pd 
+import numpy as np 
+
+dic = {"Name" : ["Harshal" , "Rohan" , "Altaf" , "Aditya"],
+       "Age" : [23,43,25,45],
+       "city" : ["Ayodhya","Vrindavan","Dwaraka","Gokul"]
+       }
+
+df = pd.DataFrame(dic)
+# print(df)
+
+# df.to_csv("Friends.csv") # this function convert the file into csv file 
+
+# print(df.head(2)) # it will give you the first two row of the data 
+
+# print(df.tail(2)) # it will give you the last two row of the data 
+
+# print(df.describe())# to find out [count , mean , std , min , 25% , 50% , 75% , max]
+
+# data = pd.read_csv("data.csv") # this will help you to read the csv file or to see
+# print(data)
+
+# print(data.head(15)) # to read the upper 15 rows because the data is too large and we can not see if we not use [head] function
+
+# print(df['Age']) 
+df["Age"][2]= 50  # age ke right side jo likha hai vo index hai 
+# print(df)
+
+# df.index = ['first','second','thrid','fourth'] # it will change index from [0,1,2,3] to index [first,second,third,fourth]
+# print(df)
+
+# ser = pd.Series(np.random.rand(34)) #this code will generate lseries data frame randomly upto [34]
+# print(ser)
+# print(type(ser))
+
+newdf = pd.DataFrame(np.random.rand(345,6), index = np.arange(345))
+# print(newdf)
+# print(newdf.head(50))
+# print(newdf.describe())
+
+# print(newdf.T) # this function will do transpose of the data 
+
+# print(newdf.head())
+# print(newdf.sort_index(axis = 0 , ascending=False))
+# print(newdf.sort_index(axis=1,ascending=False))
+
+# newdf.loc[0,0] = 543 # this function is use to change the number .
+# print(newdf)
+
+# print(newdf.iloc[0,4])
+print(newdf.iloc[[0,6],[1,3]])

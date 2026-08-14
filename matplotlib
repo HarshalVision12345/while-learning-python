@@ -1,0 +1,597 @@
+# import numpy as np
+# import matplotlib.pyplot as plt 
+# x = np.arange(1,11)
+# y = x*2
+# plt.bar(x,y)
+# plt.show()
+
+# ------------------------------------------------------------------------------------------------------
+# import matplotlib.pyplot as plt 
+# x = ["python","c","c++","java"]
+# y= [90,84,70,85]
+# plt.xlabel("Programming launguages")
+# plt.ylabel("percentage")
+# plt.title("Demands")
+# c = ['y','r','b','g']
+# plt.bar(x,y,width=0.3,color=c,edgecolor='black',linewidth=5,linestyle = ":")
+# plt.show()
+
+# --------------------------------------------------------------------------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# x = np.array([1,3,7,9,11])
+# y = np.array([2,4,6,10,2])
+# plt.plot(x,y)
+# plt.show()
+
+# Default x-points 
+# if we do not specify the points in x axis then the default values 0,1,2,3,..... will apply 
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# y = np.array([2,4,6,10,2])
+# plt.plot(y)
+# plt.show()
+
+# 3rd lecture(sharad)---------------------------------------------------------------------------------------
+# you can use argument marker to emphasize each point with specified marked .
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# y = np.array([3,8,1,10])
+# plt.plot(y,marker='o')
+# plt.show()
+
+# # format strings"fmt" - marker|line|color
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# y = np.array([3,8,1,10])
+# plt.plot(y,'o-.r')
+# plt.show()
+
+# line reference 
+# (-) -> SOLID LINE 
+# (:) -> DOTTED LINE 
+# (--) -> DASHED LINE 
+# (-.) -> DASHEDLINE/DOTTEDLINE
+
+# color reference --------------
+#  r = red 
+# g = green 
+# c = cyan 
+# m = magenta
+# y = yellow 
+# k = black 
+# w = white 
+
+# MARKER SIZE(ms) -------------------------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# y = np.array([3,8,1,10])
+# plt.plot(y,marker='o',ms=20)
+# plt.show()
+
+# MARKER EDGE COLOR (mec)------------------------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# y = np.array([3,8,1,10])
+# plt.plot(y,marker='o',ms=20,mec='r')
+# plt.show()
+
+# MARKER FACE COLOR (mfc)--------------------------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# y = np.array([3,8,1,10])
+# plt.plot(y,marker='o',ms=20,mec='r',mfc='k')
+# plt.show()
+
+# lecture-4 ----------------------------------------------------------------------
+# CREATE LABEL FOR PLOT 
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# x = np.array([80,85,90,95,100,105,110,115,120,125])
+# y = np.array([240,250,260,270,280,290,300,310,320,330])
+# plt.plot(x,y)
+# plt.xlabel("x-axis")
+# plt.ylabel("y-axis")
+# plt.title("GRAPH")
+# plt.show()
+
+# Now we will set the font property for title and labels via "fontdict"------------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# x = np.array([80,85,90,95,100,105,110,115,120,125])
+# y = np.array([240,250,260,270,280,290,300,310,320,330])
+
+# font1 = {'family':'serif','color':'blue','size':20}
+# font2 = {'family':'serif','color':'darkred','size':15}
+
+
+# plt.xlabel("x-axis",fontdict=font2)
+# plt.ylabel("y-axis",fontdict=font2)
+# plt.title("GRAPH",fontdict=font1)
+# plt.plot(x,y)
+# plt.show()
+
+
+# you can also change the location of title via("loc")------------------------------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# x = np.array([80,85,90,95,100,105,110,115,120,125])
+# y = np.array([240,250,260,270,280,290,300,310,320,330])
+
+# font1 = {'family':'serif','color':'blue','size':20}
+# font2 = {'family':'serif','color':'darkred','size':15}
+
+
+# plt.xlabel("x-axis",fontdict=font2)
+# plt.ylabel("y-axis",fontdict=font2)
+# plt.title("GRAPH",fontdict=font1,loc="left")
+# plt.plot(x,y)
+# plt.show()
+
+# lecture - (6)---------------------------------------------------------------------------------
+# adding the grid lines to a plot via ["grid()"]
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# x = np.array([80,85,90,95,100,105,110,115,120,125])
+# y = np.array([240,250,260,270,280,290,300,310,320,330])
+# font1 = {'family':'serif','color':'blue','size':20}
+# font2 = {'family':'serif','color':'darkred','size':15}
+# plt.xlabel("x-axis",fontdict=font2)
+# plt.ylabel("y-axis",fontdict=font2)
+# plt.title("GRAPH",fontdict=font1)
+# plt.plot(x,y)
+
+# plt.grid()
+
+
+# plt.show()
+
+# now we will specify which grid lines to display via (x-axis or y-axis)------------------------------------------
+# [legal values are x and y both default and both are default values ]
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# x = np.array([80,85,90,95,100,105,110,115,120,125])
+# y = np.array([240,250,260,270,280,290,300,310,320,330])
+# font1 = {'family':'serif','color':'blue','size':20}
+# font2 = {'family':'serif','color':'darkred','size':15}
+# plt.xlabel("x-axis",fontdict=font2)
+# plt.ylabel("y-axis",fontdict=font2)
+# plt.title("GRAPH",fontdict=font1)
+# plt.plot(x,y)
+
+# plt.grid(axis='x')
+# # plt.grid(axis='y')
+
+
+# plt.show()
+
+
+# setting up the line properties for the grid ----------------------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# x = np.array([80,85,90,95,100,105,110,115,120,125])
+# y = np.array([240,250,260,270,280,290,300,310,320,330])
+# font1 = {'family':'serif','color':'blue','size':20}
+# font2 = {'family':'serif','color':'darkred','size':15}
+# plt.xlabel("x-axis",fontdict=font2)
+# plt.ylabel("y-axis",fontdict=font2)
+# plt.title("GRAPH",fontdict=font1)
+# plt.plot(x,y)
+
+# plt.grid(color='green',linestyle="-",linewidth=0.5)
+
+
+
+# plt.show()
+
+
+
+# lecture - 7  
+# dispaly the multiple plots - with subplot() you can draw mutiple plots in one figure .
+# import matplotlib.pyplot as plt 
+# import numpy as np
+
+# # plot1
+# x = np.array([0,1,2,3])
+# y = np.array([3,8,1,10])
+# plt.subplot(1,2,1) # the figure  has 1-row , 2-coloum , and this plot is the 1st plot .
+# plt.plot(x,y)
+
+
+# # plot2
+# x = np.array([0,1,2,3])
+# y = np.array([10,20,30,40])
+# plt.subplot(1,2,2)
+# plt.plot(x,y)
+
+# plt.show()
+
+# now we will draw a challenge of 6 plot ---------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np
+
+# # plot1
+# x = np.array([0,1,2,3])
+# y = np.array([3,8,1,10])
+# plt.subplot(2,3,1) 
+# plt.plot(x,y)
+# plt.title("sales")
+
+
+# # plot2
+# x = np.array([0,1,2,3])
+# y = np.array([10,20,30,40])
+# plt.subplot(2,3,2)
+# plt.plot(x,y)
+# plt.title("production")
+
+
+
+# # plot3
+# x = np.array([0,1,2,3]) 
+# y = np.array([3,8,1,10])
+# plt.subplot(2,3,3) 
+# plt.plot(x,y)
+# plt.title("business")
+
+
+# # plot4
+# x = np.array([0,1,2,3])
+# y = np.array([10,20,30,40])
+# plt.subplot(2,3,4)
+# plt.plot(x,y)
+# plt.title("growth")
+
+# # plot5
+# x = np.array([0,1,2,3])
+# y = np.array([3,8,1,10])
+# plt.subplot(2,3,5) 
+# plt.plot(x,y)
+# plt.title("investement")
+
+
+# # plot6
+# x = np.array([0,1,2,3])
+# y = np.array([10,20,30,40])
+# plt.subplot(2,3,6)
+# plt.plot(x,y)
+# plt.title("startup")
+
+
+# plt.show()
+
+
+# now we will give suptitle - (super title)
+# import matplotlib.pyplot as plt 
+# import numpy as np
+
+# # plot1
+# x = np.array([0,1,2,3])
+# y = np.array([3,8,1,10])
+# plt.subplot(2,3,1) 
+# plt.plot(x,y)
+# plt.title("sales")
+
+
+# # plot2
+# x = np.array([0,1,2,3])
+# y = np.array([10,20,30,40])
+# plt.subplot(2,3,2)
+# plt.plot(x,y)
+# plt.title("production")
+
+
+
+# # plot3
+# x = np.array([0,1,2,3]) 
+# y = np.array([3,8,1,10])
+# plt.subplot(2,3,3) 
+# plt.plot(x,y)
+# plt.title("business")
+
+
+# # plot4
+# x = np.array([0,1,2,3])
+# y = np.array([10,20,30,40])
+# plt.subplot(2,3,4)
+# plt.plot(x,y)
+# plt.title("growth")
+
+# # plot5 
+# x = np.array([0,1,2,3])
+# y = np.array([3,8,1,10])
+# plt.subplot(2,3,5) 
+# plt.plot(x,y)
+# plt.title("investement")
+
+
+# # plot6
+# x = np.array([0,1,2,3]) 
+# y = np.array([10,20,30,40])
+# plt.subplot(2,3,6)
+# plt.plot(x,y)
+# plt.title("startup")
+
+# plt.suptitle("MY Growth")
+# plt.show()
+
+# LECTURE - (8) ----------------------------------------------------------------------------------------
+# # scatter - the scatter function plots one dot for each observation 
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# x = np.array([5,7,8,72,17,2,9,4,11,12,9,6])
+# y = np.array([99,86,87,88,111,86,104,87,77,56,60,120])
+
+# plt.scatter(x,y)
+# plt.show()
+
+# now we will compare 2 plots on same figure -----------------------------------------
+
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# # # day - 1 (the age and speed of 12 cars)
+# x = np.array([5,7,8,72,17,2,9,4,11,12,9,6])
+# y = np.array([99,86,87,88,111,86,104,87,77,56,60,120])
+# plt.scatter(x,y)
+
+# # day - 2 (the age and speed of )
+# x = np.array([2,2,8,1,15,8,12,9,7,6,10,15,5,17])
+# y = np.array([203,105,130,150,99,111,112,104,200,100,180,190,199,300])
+
+# plt.scatter(x,y)
+# plt.show()
+
+
+# now we will set our own color of the markers ----------------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# # # day - 1 (the age and speed of 12 cars)
+# x = np.array([5,7,8,72,17,2,9,4,11,12,9,6])
+# y = np.array([99,86,87,88,111,86,104,87,77,56,60,120])
+# plt.scatter(x,y,color='hotpink')
+
+# # day - 2 (the age and speed of )
+# x = np.array([2,2,8,1,15,8,12,9,7,6,10,15,5,17])
+# y = np.array([203,105,130,150,99,111,112,104,200,100,180,190,199,300])
+
+# plt.scatter(x,y,color='red')
+# plt.show()
+
+# now you can change color of each dots -----------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# # day - 1 (the age and speed of 12 cars)
+# x = np.array([5,7,8,72,17,2,9,4,11,12,9,6])
+# y = np.array([99,86,87,88,111,86,104,87,77,56,60,120])
+# color1 = (["red","black","blue","orange","yellow","purple","beige","gray","cyan","pink","magenta","green"])
+# plt.scatter(x,y,color=color1)
+
+# # day - 2 (the age and speed of )
+# # x = np.array([2,2,8,1,15,8,12,9,7,6,10,15,5,17])
+# # y = np.array([203,105,130,150,99,111,112,104,200,100,180,190,199,300])
+
+# # plt.scatter(x,y)
+# plt.show()
+
+# now we will create a color array , and specify a colormap in scatter plot 
+
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# # day - 1 (the age and speed of 12 cars)
+# x = np.array([5,7,8,72,17,2,9,4,11,12,9,6])
+# y = np.array([99,86,87,88,111,86,104,87,77,56,60,120])
+
+# colors = np.array([0,10,20,30,40,50,60,70,80,90,100,45])
+
+# plt.scatter(x,y,c=colors,cmap='viridis')
+# plt.show()
+
+# you can also include color bar in the plot --------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# # day - 1 (the age and speed of 12 cars)
+# x = np.array([5,7,8,72,17,2,9,4,11,12,9,6])
+# y = np.array([99,86,87,88,111,86,104,87,77,56,60,120])
+
+# colors = np.array([0,10,20,30,40,50,60,70,80,90,100,45])
+
+# plt.scatter(x,y,c=colors,cmap='viridis')
+# plt.colorbar()
+
+# plt.show()
+
+
+# you can also change the size ----------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# # day - 1 (the age and speed of 12 cars)
+# x = np.array([5,7,8,72,17,2,9,4,11,12,9,6])
+# y = np.array([99,86,87,88,111,86,104,87,77,56,60,120])
+
+# sizes = np.array([20,50,100,200,1000,2000,500,600,800,700,400,300])
+
+# plt.scatter(x,y,s = sizes)
+
+# plt.show()
+
+# alpha -  you can adjust the transparency of thr dots --------------
+
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# # day - 1 (the age and speed of 12 cars)
+# x = np.array([5,7,8,72,17,2,9,4,11,12,9,6])
+# y = np.array([99,86,87,88,111,86,104,87,77,56,60,120])
+
+# sizes = np.array([20,50,100,200,1000,2000,500,600,800,700,400,300])
+
+# plt.scatter(x,y,s = sizes,alpha=0.5)
+
+# plt.show()
+
+
+# now we will combine color,size and alpha -----------------------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# x = np.random.randint(100,size=(100))
+# y = np.random.randint(100,size=(100))
+
+# colors = np.random.randint(100,size=(100))
+# sizes = 10*np.random.randint(100,size=(100))
+
+# plt.scatter(x,y,c=colors,s=sizes,alpha=0.5,cmap="nipy_spectral")
+# plt.colorbar()
+# plt.show()
+
+# lecture - (9)---------------------------------------------------------
+# now in this section we will create vertical bar bar()
+
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# x = np.array(["A","B","C","D"])
+# y = np.array([3,8,1,10])
+
+# plt.bar(x,y)
+# plt.show()
+
+# now we will create horizontal bar --------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# x = np.array(["A","B","C","D"])
+# y = np.array([3,8,1,10])
+
+# plt.barh(x,y)
+# plt.show()
+
+# color of the bar() and barh() -----------------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# x = np.array(["A","B","C","D"])
+# y = np.array([3,8,1,10])
+
+# plt.barh(x,y,color="red")
+
+# plt.show()
+
+# how we can change the bar width for vertical bar----------------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# x = np.array(["A","B","C","D"])
+# y = np.array([3,8,1,10])
+
+# plt.bar(x,y,width=0.3)
+# plt.show()
+
+# how we can change the bar height for horizontal bar---------------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# x = np.array(["A","B","C","D"])
+# y = np.array([3,8,1,10])
+
+# plt.barh(x,y,height=0.4)
+# plt.show()
+
+
+# lecture - (10)
+# Histogram - a histogram is a graph showing the frequency distribution -------------------------------------------
+# example - say you ask for the height of 250 people then how we will make a histogram 
+# hist() function 
+# the hist() funuction will read the array  and produce the histogram ---------------
+
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+
+# x = np.random.normal(170,10,250)
+# plt.hist(x)
+# plt.show()
+
+# lecture - (11)-----------------------------------------------------------------------
+# creating the pie chart ----------------------------------------
+
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# y = np.array([35,25,15,25])
+
+# plt.pie(y)
+# plt.show()
+
+# now we will label the pie chart ------------------------
+
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# y = np.array([35,25,15,25])
+# mylables = ["Apple","Banana","Cherry","Mango"]
+# plt.pie(y,labels=mylables)
+# plt.show()
+
+# startangle parameter - the default start angle is at the x axis but you can change the start angle by specifying startangle parameter -----------------------------------
+
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# y = np.array([35,25,15,25])
+# mylables = ["Apple","Banana","Cherry","Mango"]
+# plt.pie(y,labels=mylables,startangle=90)
+# plt.show()
+
+# how to explode the pie chart by a value ------------------------------------------
+
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# y = np.array([35,25,15,25])
+# mylables = ["Apple","Banana","Cherry","Mango"]
+
+# myexplode = [0.1,0,0,0]
+
+# plt.pie(y,labels=mylables,explode=myexplode,shadow=True)
+# plt.show()
+
+
+# you can also specify the color for each wedge --------------------------------------
+
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# y = np.array([35,25,15,25])
+# mylables = ["Apple","Banana","Cherry","Mango"]
+
+# mycolors = ["black","hotpink","b","#4CAF50"]
+
+# plt.pie(y,labels=mylables,shadow=True,colors = mycolors)
+# plt.show()
+
+# we can also add the legend - list of explanation 
+
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# y = np.array([35,25,15,25])
+# mylables = ["Apple","Banana","Cherry","Mango"]
+
+# plt.pie(y,labels=mylables)
+# plt.legend()
+# plt.show()
+
+
+
+# now we will add legend with header ----------------------------------------
+# import matplotlib.pyplot as plt 
+# import numpy as np 
+# y = np.array([35,25,15,25])
+# mylables = ["Apple","Banana","Cherry","Mango"]
+
+
+# plt.pie(y,labels=mylables)
+# plt.legend(title =" Fruits ")
+# plt.show()
